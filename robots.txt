@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://papelariaword.com.br/sitemap.xml
+Sitemap: https://worldsstudys.com.br/sitemap.xml
